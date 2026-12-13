@@ -64,7 +64,7 @@ header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 8
 .search-row input:focus{border-color:var(--accent)}
 .privacy-note{margin:14px auto 0;color:var(--muted);font-size:.86rem}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:14px;padding:26px 0 48px}
-.card{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);width:100%}
+.card{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);width:100%;color:inherit;text-decoration:none;cursor:pointer}
 .card:hover{border-color:var(--accent)}
 .card .tile{width:46px;height:46px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center}
 .card h3{margin:0;font-size:1.02rem}.card p{margin:0;color:var(--muted);font-size:.9rem}
@@ -182,6 +182,7 @@ footer .wrap{display:flex;flex-direction:column;gap:14px}
   </div>
 </div>
 
+<!-- bambu:seo-tool -->
 <footer>
   <div class="wrap">
     <nav class="foot-links" id="footLinks" aria-label="Família Bambu"></nav>
@@ -784,9 +785,9 @@ function renderGrid(filter){
   TOOLS.forEach(function(tool){
     var meta=t("tools")[tool.id];
     if(filter&&(meta[0]+" "+meta[1]).toLowerCase().indexOf(filter.toLowerCase())<0)return;
-    var card=el("button","card");card.type="button";
+    var card=el("a","card");card.href="/meme/"+BAMBU_TOOL_SLUGS[tool.id]+"/";
     card.innerHTML='<span class="tile">'+tool.icon+'</span><h3>'+esc(meta[0])+'</h3><p>'+esc(meta[1])+'</p>';
-    card.addEventListener("click",function(){openTool(tool.id);});
+    card.addEventListener("click",function(e){if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button)return;e.preventDefault();openTool(tool.id);bambuPushTool(tool.id);});
     grid.appendChild(card);
   });
 }
@@ -857,8 +858,8 @@ document.querySelectorAll(".lang-switch button").forEach(function(b){
   });
 });
 $("#search").addEventListener("input",function(){renderGrid(this.value.trim());});
-$("#backBtn").addEventListener("click",goHome);
-$("#brandBtn").addEventListener("click",goHome);
+$("#backBtn").addEventListener("click",function(){goHome();bambuPushHome();});
+$("#brandBtn").addEventListener("click",function(){goHome();bambuPushHome();});
 
 /* ad: show only if it actually fills */
 (function(){
@@ -871,9 +872,35 @@ $("#brandBtn").addEventListener("click",goHome);
   },3500);
 })();
 
+/* ---------- páginas por ferramenta (Portal Bambu) ---------- */
+var BAMBU_TOOL_SLUGS={"meme": "gerador-de-memes", "sticker": "figurinha-whatsapp", "story": "status-whatsapp", "frame": "molduras-e-baloes", "avatar": "criador-de-avatar"};
+var BAMBU_SLUG_TOOLS={};Object.keys(BAMBU_TOOL_SLUGS).forEach(function(k){BAMBU_SLUG_TOOLS[BAMBU_TOOL_SLUGS[k]]=k;});
+var BAMBU_HOME_TITLE=document.title;
+function bambuToolFromUrl(){
+  if(window.__BAMBU_INITIAL_TOOL__&&BAMBU_TOOL_SLUGS[window.__BAMBU_INITIAL_TOOL__])return window.__BAMBU_INITIAL_TOOL__;
+  var m=location.pathname.match(/\/meme\/([^\/]+)\/?$/);
+  return m&&BAMBU_SLUG_TOOLS[m[1]]?BAMBU_SLUG_TOOLS[m[1]]:null;
+}
+function bambuSetTitle(id){var nome=(t("tools")[id]||[])[0];if(nome)document.title=nome+" online grátis | BambuMeme";}
+function bambuPushTool(id){
+  var slug=BAMBU_TOOL_SLUGS[id];if(!slug)return;
+  if(location.pathname!==("/meme/"+slug+"/"))history.pushState({bambuTool:id},"","/meme/"+slug+"/"+location.search);
+  bambuSetTitle(id);
+}
+function bambuPushHome(){
+  if(location.pathname!=="/meme/")history.pushState({bambuTool:null},"","/meme/"+location.search);
+  document.title=BAMBU_HOME_TITLE;
+}
+function bambuOpenTool(id){if(id)openTool(id);else goHome();}
+window.addEventListener("popstate",function(e){
+  var id=(e.state&&e.state.bambuTool)||bambuToolFromUrl();
+  bambuOpenTool(id);
+  if(id)bambuSetTitle(id);else document.title=BAMBU_HOME_TITLE;
+});
 lang=detectLang();
 renderFooter();
 applyLang();
+var bambuInitial=bambuToolFromUrl();if(bambuInitial){openTool(bambuInitial);bambuSetTitle(bambuInitial);}
 </script>
 </body>
 </html>
