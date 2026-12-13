@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Gerador de memes online grátis: faça meme com foto, crie figurinha de WhatsApp grátis em WebP 512x512, coloque texto em foto para status e story, molduras, balões de fala e avatar. Sem login, sem marca d'água, direto no navegador.">
+<meta name="keywords" content="gerador de memes online grátis, criar figurinha de WhatsApp grátis, fazer meme com foto, figurinha WhatsApp 512x512, texto em foto para status, meme sem marca d'água, gerador de avatar, balão de fala em foto, moldura para foto online">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://mariobignami.github.io/bambu-meme/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="BambuMeme">
+<meta property="og:title" content="BambuMeme — Gerador de Memes e Figurinhas de WhatsApp Grátis">
+<meta property="og:description" content="Faça meme com foto, crie figurinha de WhatsApp 512x512, texto em foto para status e story, molduras, balões e avatar. Grátis, sem login e sem marca d'água.">
+<meta property="og:url" content="https://mariobignami.github.io/bambu-meme/">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="BambuMeme — Gerador de Memes e Figurinhas de WhatsApp Grátis">
+<meta name="twitter:description" content="Faça meme com foto, crie figurinha de WhatsApp 512x512, texto em foto para status e story. Grátis, sem login, direto no navegador.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebApplication","name":"BambuMeme","url":"https://mariobignami.github.io/bambu-meme/","applicationCategory":"MultimediaApplication","operatingSystem":"Web","inLanguage":["pt-BR","en","es"],"description":"Gerador de memes online grátis, criador de figurinhas de WhatsApp 512x512, texto em foto para status e story, molduras, balões de fala e avatar montável, direto no navegador.","offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"featureList":["Gerador de meme com foto","Figurinha de WhatsApp WebP 512x512","Pacote ZIP de figurinhas","Texto em foto 9:16 para status e story","Molduras e balões de fala","Avatar e emoji montável"]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Como fazer um meme com foto grátis?","acceptedAnswer":{"@type":"Answer","text":"Abra o gerador de meme, escolha uma foto ou um fundo desenhado, escreva o texto de cima e o de baixo, ajuste tamanho e cor e baixe em PNG ou JPG. Sem login e sem marca d'água."}},
+{"@type":"Question","name":"Como criar figurinha de WhatsApp grátis?","acceptedAnswer":{"@type":"Answer","text":"Na ferramenta de figurinha, escolha a foto, ajuste o recorte quadrado e o texto e baixe o arquivo WebP 512x512, já dentro do limite do WhatsApp. Você pode adicionar várias a um pacote ZIP."}},
+{"@type":"Question","name":"Precisa instalar aplicativo ou fazer login?","acceptedAnswer":{"@type":"Answer","text":"Não. O BambuMeme roda direto no navegador do celular ou do computador, sem cadastro e sem instalar nada."}},
+{"@type":"Question","name":"Minhas fotos são enviadas para algum servidor?","acceptedAnswer":{"@type":"Answer","text":"Não. Todo o processamento acontece no seu aparelho, dentro do navegador. Nenhuma foto sai do seu celular ou computador."}},
+{"@type":"Question","name":"Qual o tamanho certo da figurinha do WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"512x512 pixels em formato WebP, com até 100 KB. O BambuMeme já exporta exatamente nesse tamanho e comprime para caber no limite."}}
+]}]}
+</script>
+<meta name="google-adsense-account" content="ca-pub-5726177251340565">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3XKNFJ2JWL"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-3XKNFJ2JWL');</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5726177251340565" crossorigin="anonymous"></script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='1.5' y='1.5' width='45' height='45' rx='12' fill='%235b21b6'/%3E%3Crect x='7' y='7' width='6' height='34' rx='3' fill='%237ee2a8'/%3E%3Crect x='7' y='17.5' width='6' height='2.4' fill='%235b21b6'/%3E%3Crect x='7' y='28.5' width='6' height='2.4' fill='%235b21b6'/%3E%3Ccircle cx='30' cy='24' r='11' fill='%23fbbf24'/%3E%3Ccircle cx='26' cy='21' r='1.8' fill='%233b0764'/%3E%3Ccircle cx='34' cy='21' r='1.8' fill='%233b0764'/%3E%3Cpath d='M24.5 27q5.5 5 11 0' stroke='%233b0764' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>BambuMeme — Gerador de Memes e Figurinhas de WhatsApp Grátis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f4f1fb;--surface:#fff;--surface2:#ece6f8;--ink:#241536;--muted:#6b5b84;--line:#ddd2f0;--accent:#7c3aed;--accent-ink:#fff;--accent-soft:#ede4fd;--sun:#f59e0b;--err:#c0392b;--ok:#15803d;--shadow:0 1px 2px rgba(50,20,90,.06),0 8px 24px rgba(50,20,90,.08);--radius:14px}
+@media(prefers-color-scheme:dark){:root{--bg:#140d22;--surface:#1e1533;--surface2:#2a1e47;--ink:#efe9fb;--muted:#b3a3d1;--line:#382a5c;--accent:#a78bfa;--accent-ink:#1c0f38;--accent-soft:#2c1e52;--err:#f1948a;--ok:#6ee7a0;--shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));overflow-x:hidden}
+button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}
+h1,h2,h3,.brand{font-family:Archivo,"IBM Plex Sans",sans-serif}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-in{max-width:1080px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.18rem;background:none;border:0;padding:4px 0;color:var(--ink);min-height:40px}
+.brand .hl{color:var(--accent)}
+.family-badge{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:6px 12px;font-size:.8rem;font-weight:600;color:var(--muted);text-decoration:none;min-height:36px}
+.family-badge:hover{color:var(--accent);border-color:var(--accent)}
+.header-spacer{flex:1}
+.lang-switch{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface)}
+.lang-switch button{border:0;background:none;padding:7px 12px;min-height:36px;font-size:.85rem;font-weight:600;color:var(--muted)}
+.lang-switch button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px;width:100%}
+.hero{padding:38px 0 6px;text-align:center}
+.hero h1{font-size:clamp(1.65rem,4.5vw,2.5rem);line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+.hero h1 .hl{color:var(--accent)}
+.hero p{margin:0 auto;max-width:640px;color:var(--muted)}
+.search-row{max-width:560px;margin:24px auto 0}
+.search-row input{width:100%;padding:13px 18px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:1rem;box-shadow:var(--shadow);outline:none;min-height:48px}
+.search-row input:focus{border-color:var(--accent)}
+.privacy-note{margin:14px auto 0;color:var(--muted);font-size:.86rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(240px,100%),1fr));gap:14px;padding:26px 0 48px}
+.card{text-align:left;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);width:100%}
+.card:hover{border-color:var(--accent)}
+.card .tile{width:46px;height:46px;border-radius:12px;background:var(--accent-soft);display:flex;align-items:center;justify-content:center}
+.card h3{margin:0;font-size:1.02rem}.card p{margin:0;color:var(--muted);font-size:.9rem}
+.tool-view{padding:20px 0 48px}
+.back-btn{background:none;border:0;color:var(--accent);font-weight:600;padding:8px 4px;min-height:40px;font-size:.95rem}
+.tool-view h2{margin:2px 0 4px;font-size:1.5rem}
+.tool-view .sub{color:var(--muted);margin:0 0 18px}
+.editor{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}
+@media(max-width:820px){.editor{grid-template-columns:minmax(0,1fr)}}
+.stage{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px;text-align:center}
+.stage canvas{max-width:100%;height:auto;border-radius:8px;touch-action:none;cursor:grab;background:repeating-conic-gradient(#cfc4e8 0% 25%,#efeaf9 0% 50%) 0 0/22px 22px}
+.stage canvas:active{cursor:grabbing}
+.stage .hint{color:var(--muted);font-size:.84rem;margin:10px 0 0}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-bottom:14px}
+label.flabel{display:block;font-weight:600;font-size:.9rem;margin:0 0 6px}
+.field{margin-bottom:14px}.field:last-child{margin-bottom:0}
+input[type=text],textarea.txt,select{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);outline:none;min-height:44px}
+textarea.txt{resize:vertical;min-height:64px}
+input[type=text]:focus,textarea.txt:focus,select:focus{border-color:var(--accent)}
+input[type=range]{width:100%;min-height:36px;accent-color:var(--accent)}
+input[type=color]{width:52px;height:40px;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:3px;cursor:pointer}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.row .grow{flex:1;min-width:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:11px;padding:11px 16px;min-height:46px;font-weight:600;font-size:.95rem;text-decoration:none;color:var(--ink)}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn.sun{background:var(--sun);border-color:var(--sun);color:#3a2403}
+.btn.block{width:100%}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.drop{border:2px dashed var(--line);border-radius:12px;padding:18px 14px;text-align:center;color:var(--muted);background:var(--bg);cursor:pointer;min-height:52px;width:100%}
+.drop:hover,.drop.over{border-color:var(--accent);color:var(--accent)}
+.drop strong{color:var(--ink)}
+.opt-row{display:flex;gap:8px;flex-wrap:wrap}
+.opt{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:38px;font-weight:600;font-size:.88rem;color:var(--muted)}
+.opt[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.swatch{width:38px;height:38px;border-radius:50%;border:2px solid var(--line);padding:0}
+.swatch[aria-pressed="true"]{border-color:var(--accent);outline:2px solid var(--accent);outline-offset:2px}
+.msg{font-size:.88rem;margin-top:10px;min-height:1.2em}
+.msg.ok{color:var(--ok)}.msg.err{color:var(--err)}
+.pack{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.pack figure{margin:0;width:74px;text-align:center}
+.pack img{width:74px;height:74px;object-fit:contain;border:1px solid var(--line);border-radius:10px;background:repeating-conic-gradient(#cfc4e8 0% 25%,#efeaf9 0% 50%) 0 0/14px 14px}
+.pack button{border:0;background:none;color:var(--err);font-size:.8rem;font-weight:600;padding:6px;min-height:32px}
+.ad-slot{max-width:1080px;margin:0 auto;padding:0 16px}
+.ad-slot .ad-box{border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);min-height:90px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+footer{border-top:1px solid var(--line);margin-top:36px;padding:26px 0 40px}
+footer .wrap{display:flex;flex-direction:column;gap:14px}
+.foot-links{display:flex;flex-wrap:wrap;gap:6px 4px}
+.foot-links a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:600;padding:7px 10px;border-radius:999px;min-height:36px;display:inline-flex;align-items:center}
+.foot-links a:hover{color:var(--accent);background:var(--accent-soft)}
+.foot-links a[aria-current="page"]{color:var(--accent-ink);background:var(--accent)}
+.foot-note{color:var(--muted);font-size:.86rem;margin:0}
+[hidden]{display:none!important}
+.seo{max-width:820px;margin:0 auto;padding:8px 0 44px}
+.seo h2{font-size:1.35rem;margin:26px 0 10px}
+.seo p{color:var(--muted);margin:0 0 12px}
+.faq-item{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px 16px;margin-bottom:10px}
+.faq-item summary{font-weight:600;cursor:pointer;padding:12px 0;min-height:44px}
+.faq-item p{margin:0 0 14px}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-in">
+    <button class="brand" id="brandBtn" aria-label="BambuMeme">
+      <svg width="34" height="34" viewBox="0 0 48 48" aria-hidden="true"><rect x="1.5" y="1.5" width="45" height="45" rx="12" fill="#5b21b6"/><rect x="7" y="7" width="6" height="34" rx="3" fill="#7ee2a8"/><rect x="7" y="17.5" width="6" height="2.4" fill="#5b21b6"/><rect x="7" y="28.5" width="6" height="2.4" fill="#5b21b6"/><circle cx="30" cy="24" r="11" fill="#fbbf24"/><circle cx="26" cy="21" r="1.8" fill="#3b0764"/><circle cx="34" cy="21" r="1.8" fill="#3b0764"/><path d="M24.5 27q5.5 5 11 0" stroke="#3b0764" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+      <span>Bambu<span class="hl">Meme</span></span>
+    </button>
+    <a class="family-badge" href="https://mariobignami.github.io/" target="_blank" rel="noopener">
+      <svg width="14" height="14" viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="4" width="9" height="40" rx="4.5" fill="#22a35a"/><rect x="14" y="16" width="9" height="3" fill="#fff"/><rect x="14" y="29" width="9" height="3" fill="#fff"/><rect x="28" y="10" width="8" height="34" rx="4" fill="#7ee2a8"/><rect x="28" y="22" width="8" height="3" fill="#fff"/></svg>
+      <span data-i18n="family">Família Bambu</span>
+    </a>
+    <div class="header-spacer"></div>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button data-lang="pt" aria-pressed="true">PT</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="homeView">
+    <div class="hero">
+      <h1 id="heroTitle">Meme, figurinha e story <span class="hl">em segundos</span></h1>
+      <p data-i18n="heroSub">Gerador de memes, figurinhas de WhatsApp no tamanho certo, texto em foto para status, molduras, balões de fala e avatar montável. Grátis e sem login.</p>
+      <div class="search-row"><input id="search" type="search"></div>
+      <p class="privacy-note" data-i18n="privacy">Sua foto nunca sai do aparelho: tudo é feito no seu navegador.</p>
+    </div>
+    <div class="grid" id="toolGrid"></div>
+  </section>
+
+  <section id="toolView" class="tool-view" hidden>
+    <button class="back-btn" id="backBtn">← <span data-i18n="back">Todas as ferramentas</span></button>
+    <h2 id="toolTitle"></h2>
+    <p class="sub" id="toolSub"></p>
+    <div id="toolBody"></div>
+  </section>
+
+  <section class="seo" aria-label="Sobre o BambuMeme">
+    <h2 id="aboutTitle">Como funciona o BambuMeme</h2>
+    <p id="aboutText">O BambuMeme é um gerador de memes online grátis que funciona direto no navegador, sem login e sem marca d'água. Para fazer meme com foto, escolha uma imagem do seu aparelho ou um dos fundos desenhados, escreva o texto de cima e o de baixo no estilo clássico e baixe em PNG ou JPG. Para criar figurinha de WhatsApp grátis, recorte a foto no formato quadrado: a figurinha sai em WebP 512×512, já dentro do limite de tamanho do WhatsApp, com fundo transparente ou colorido, e você pode juntar várias em um pacote ZIP. Também dá para colocar texto em foto para status e story no formato 9:16, colar molduras e balões de fala desenhados e montar um avatar ou emoji personalizado. Como tudo é processado no seu aparelho, nenhuma foto é enviada para servidor nenhum.</p>
+    <h2 id="faqTitle">Perguntas frequentes</h2>
+    <div id="faqList">
+      <details class="faq-item"><summary>Como fazer um meme com foto grátis?</summary><p>Abra o gerador de meme, escolha uma foto ou um fundo desenhado, escreva o texto de cima e o de baixo, ajuste tamanho e cor e baixe em PNG ou JPG. Sem login e sem marca d'água.</p></details>
+      <details class="faq-item"><summary>Como criar figurinha de WhatsApp grátis?</summary><p>Na ferramenta de figurinha, escolha a foto, ajuste o recorte quadrado e o texto e baixe o arquivo WebP 512×512, já dentro do limite do WhatsApp. Você pode adicionar várias a um pacote ZIP.</p></details>
+      <details class="faq-item"><summary>Precisa instalar aplicativo ou fazer login?</summary><p>Não. O BambuMeme roda direto no navegador do celular ou do computador, sem cadastro e sem instalar nada.</p></details>
+      <details class="faq-item"><summary>Minhas fotos são enviadas para algum servidor?</summary><p>Não. Todo o processamento acontece no seu aparelho, dentro do navegador. Nenhuma foto sai do seu celular ou computador.</p></details>
+      <details class="faq-item"><summary>Qual o tamanho certo da figurinha do WhatsApp?</summary><p>512×512 pixels em formato WebP, com até 100 KB. O BambuMeme já exporta exatamente nesse tamanho e comprime para caber no limite.</p></details>
+    </div>
+  </section>
+</main>
+
+<div class="ad-slot" id="adSlot" hidden>
+  <div class="ad-box">
+    <ins class="adsbygoogle" style="display:block;width:100%" data-ad-client="ca-pub-5726177251340565" data-ad-slot="0000000000" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <nav class="foot-links" id="footLinks" aria-label="Família Bambu"></nav>
+    <p class="foot-note" data-i18n="footNote">BambuMeme faz parte da Família Bambu: ferramentas gratuitas que rodam no seu navegador, sem login e sem enviar seus arquivos para servidor nenhum.</p>
+  </div>
+</footer>
+<script>
+"use strict";
+var I18N={
+pt:{family:"Família Bambu",heroTitle:'Meme, figurinha e story <span class="hl">em segundos</span>',heroSub:"Gerador de memes, figurinhas de WhatsApp no tamanho certo, texto em foto para status, molduras, balões de fala e avatar montável. Grátis e sem login.",searchPh:"Buscar ferramenta…",privacy:"Sua foto nunca sai do aparelho: tudo é feito no seu navegador.",back:"Todas as ferramentas",footNote:"BambuMeme faz parte da Família Bambu: ferramentas gratuitas que rodam no seu navegador, sem login e sem enviar seus arquivos para servidor nenhum.",
+tools:{meme:["Gerador de meme","Sua foto ou um fundo desenhado, texto em cima e embaixo no estilo clássico, arrastável. Baixe em PNG ou JPG."],sticker:["Figurinha de WhatsApp","Recorte quadrado 512×512 em WebP dentro do limite do WhatsApp, com fundo transparente ou colorido. Monte um pacote ZIP com várias."],story:["Texto em foto (story)","Foto em 9:16 para status e story, com texto grande, faixa, contorno ou caixa colorida."],frame:["Molduras e balões","Molduras desenhadas e balões de fala, pensamento e grito para colar na sua foto."],avatar:["Avatar e emoji","Monte um rosto: pele, olhos, boca, cabelo e acessório. Baixe como imagem ou figurinha."]},
+drop:"<strong>Toque para escolher uma foto</strong> ou arraste e solte aqui",orBg:"Ou use um fundo desenhado:",topText:"Texto de cima",bottomText:"Texto de baixo",text:"Texto",size:"Tamanho do texto",color:"Cor do texto",outline:"Contorno preto",downloadPng:"Baixar PNG",downloadJpg:"Baixar JPG",dragHint:"Arraste os textos e a foto na imagem para posicionar. Role ou pinçe para dar zoom.",zoom:"Zoom da foto",bg:"Fundo",transparent:"Transparente",solid:"Cor sólida",bgColor:"Cor do fundo",dlSticker:"Baixar figurinha WebP 512×512",addPack:"Adicionar ao pacote",pack:"Pacote de figurinhas",dlZip:"Baixar pacote ZIP",packEmpty:"Nenhuma figurinha no pacote ainda. Crie uma e toque em “Adicionar ao pacote”.",remove:"remover",stickerOk:function(kb){return "Figurinha pronta: 512×512, "+kb+" KB (limite do WhatsApp: 100 KB)."},packCount:function(n){return n+" figurinha(s) no pacote."},style:"Estilo do texto",stBand:"Faixa",stOutline:"Contorno",stBox:"Caixa",position:"Posição do texto",frameStyle:"Moldura",balloonStyle:"Balão",balloonText:"Texto do balão",none:"Nenhuma",skin:"Tom de pele",eyes:"Olhos",mouth:"Boca",hair:"Cabelo",accessory:"Acessório",random:"Surpreenda-me",dlStickerAvatar:"Baixar como figurinha",exported:"Imagem baixada. Aproveite!",zipOk:"Pacote ZIP baixado. Descompacte e adicione as figurinhas no WhatsApp.",errImg:"Não consegui abrir essa imagem. Tente outra foto.",
+bgs:{sol:"Explosão",palco:"Palco",praia:"Praia",noite:"Noite",quadrinhos:"Quadrinhos",xadrez:"Xadrez pop"},
+frames:{none:"Nenhuma",polaroid:"Polaroid",neon:"Neon",comic:"Quadrinhos",fita:"Fita adesiva"},
+balloons:{fala:"Fala",pensamento:"Pensamento",grito:"Grito",placa:"Plaquinha"},
+faqTitle:"Perguntas frequentes",aboutTitle:"Como funciona o BambuMeme",
+about:"O BambuMeme é um gerador de memes online grátis que funciona direto no navegador, sem login e sem marca d'água. Para fazer meme com foto, escolha uma imagem do seu aparelho ou um dos fundos desenhados, escreva o texto de cima e o de baixo no estilo clássico e baixe em PNG ou JPG. Para criar figurinha de WhatsApp grátis, recorte a foto no formato quadrado: a figurinha sai em WebP 512×512, já dentro do limite de tamanho do WhatsApp, com fundo transparente ou colorido, e você pode juntar várias em um pacote ZIP. Também dá para colocar texto em foto para status e story no formato 9:16, colar molduras e balões de fala desenhados e montar um avatar ou emoji personalizado. Como tudo é processado no seu aparelho, nenhuma foto é enviada para servidor nenhum.",
+faq:[["Como fazer um meme com foto grátis?","Abra o gerador de meme, escolha uma foto ou um fundo desenhado, escreva o texto de cima e o de baixo, ajuste tamanho e cor e baixe em PNG ou JPG. Sem login e sem marca d'água."],["Como criar figurinha de WhatsApp grátis?","Na ferramenta de figurinha, escolha a foto, ajuste o recorte quadrado e o texto e baixe o arquivo WebP 512×512, já dentro do limite do WhatsApp. Você pode adicionar várias a um pacote ZIP."],["Precisa instalar aplicativo ou fazer login?","Não. O BambuMeme roda direto no navegador do celular ou do computador, sem cadastro e sem instalar nada."],["Minhas fotos são enviadas para algum servidor?","Não. Todo o processamento acontece no seu aparelho, dentro do navegador. Nenhuma foto sai do seu celular ou computador."],["Qual o tamanho certo da figurinha do WhatsApp?","512×512 pixels em formato WebP, com até 100 KB. O BambuMeme já exporta exatamente nesse tamanho e comprime para caber no limite."]]},
+en:{family:"Bambu Family",heroTitle:'Memes, stickers and stories <span class="hl">in seconds</span>',heroSub:"Meme generator, WhatsApp stickers at the exact size, text on photo for status and stories, frames, speech balloons and a build-your-own avatar. Free, no login.",searchPh:"Search tools…",privacy:"Your photo never leaves your device: everything runs in your browser.",back:"All tools",footNote:"BambuMeme is part of the Bambu Family: free tools that run in your browser, no login, and your files are never sent to any server.",
+tools:{meme:["Meme generator","Your photo or a drawn background, classic top and bottom text you can drag around. Download as PNG or JPG."],sticker:["WhatsApp sticker","Square 512×512 WebP crop within WhatsApp's size limit, transparent or colored background. Build a ZIP pack with many."],story:["Text on photo (story)","9:16 photo for status and stories, with big text, band, outline or colored box."],frame:["Frames & balloons","Drawn frames plus speech, thought and shout balloons to stick on your photo."],avatar:["Avatar & emoji","Build a face: skin, eyes, mouth, hair and accessory. Download as image or sticker."]},
+drop:"<strong>Tap to pick a photo</strong> or drag and drop it here",orBg:"Or use a drawn background:",topText:"Top text",bottomText:"Bottom text",text:"Text",size:"Text size",color:"Text color",outline:"Black outline",downloadPng:"Download PNG",downloadJpg:"Download JPG",dragHint:"Drag the texts and the photo to position them. Scroll or pinch to zoom.",zoom:"Photo zoom",bg:"Background",transparent:"Transparent",solid:"Solid color",bgColor:"Background color",dlSticker:"Download WebP sticker 512×512",addPack:"Add to pack",pack:"Sticker pack",dlZip:"Download ZIP pack",packEmpty:"No stickers in the pack yet. Create one and tap “Add to pack”.",remove:"remove",stickerOk:function(kb){return "Sticker ready: 512×512, "+kb+" KB (WhatsApp limit: 100 KB)."},packCount:function(n){return n+" sticker(s) in the pack."},style:"Text style",stBand:"Band",stOutline:"Outline",stBox:"Box",position:"Text position",frameStyle:"Frame",balloonStyle:"Balloon",balloonText:"Balloon text",none:"None",skin:"Skin tone",eyes:"Eyes",mouth:"Mouth",hair:"Hair",accessory:"Accessory",random:"Surprise me",dlStickerAvatar:"Download as sticker",exported:"Image downloaded. Enjoy!",zipOk:"ZIP pack downloaded. Unzip it and add the stickers in WhatsApp.",errImg:"I couldn't open that image. Try another photo.",
+bgs:{sol:"Burst",palco:"Stage",praia:"Beach",noite:"Night",quadrinhos:"Comic",xadrez:"Pop check"},
+frames:{none:"None",polaroid:"Polaroid",neon:"Neon",comic:"Comic",fita:"Tape"},
+balloons:{fala:"Speech",pensamento:"Thought",grito:"Shout",placa:"Sign"},
+faqTitle:"Frequently asked questions",aboutTitle:"How BambuMeme works",
+about:"BambuMeme is a free online meme generator that runs right in your browser, with no login and no watermark. To make a meme with a photo, pick an image from your device or one of the drawn backgrounds, write the classic top and bottom text and download as PNG or JPG. To create a free WhatsApp sticker, crop the photo square: the sticker comes out as a 512×512 WebP, already within WhatsApp's size limit, with a transparent or colored background, and you can bundle several into a ZIP pack. You can also put text on a photo for status and stories in 9:16, stick drawn frames and speech balloons on it, and build a custom avatar or emoji. Since everything is processed on your device, no photo is ever sent to a server.",
+faq:[["How do I make a meme with a photo for free?","Open the meme generator, pick a photo or a drawn background, write the top and bottom text, adjust size and color, and download as PNG or JPG. No login, no watermark."],["How do I create a free WhatsApp sticker?","In the sticker tool, pick the photo, adjust the square crop and text, and download the 512×512 WebP file, already within WhatsApp's limit. You can add several to a ZIP pack."],["Do I need to install an app or log in?","No. BambuMeme runs right in your phone or computer browser, with no sign-up and nothing to install."],["Are my photos uploaded to a server?","No. All processing happens on your device, inside the browser. No photo leaves your phone or computer."],["What is the correct WhatsApp sticker size?","512×512 pixels in WebP format, up to 100 KB. BambuMeme exports exactly that size and compresses to fit the limit."]]},
+es:{family:"Familia Bambu",heroTitle:'Memes, stickers e historias <span class="hl">en segundos</span>',heroSub:"Generador de memes, stickers de WhatsApp en el tamaño exacto, texto en foto para estados e historias, marcos, globos de diálogo y avatar armable. Gratis y sin registro.",searchPh:"Buscar herramienta…",privacy:"Tu foto nunca sale del dispositivo: todo se hace en tu navegador.",back:"Todas las herramientas",footNote:"BambuMeme forma parte de la Familia Bambu: herramientas gratuitas que funcionan en tu navegador, sin registro y sin enviar tus archivos a ningún servidor.",
+tools:{meme:["Generador de memes","Tu foto o un fondo dibujado, texto arriba y abajo en el estilo clásico, arrastrable. Descarga en PNG o JPG."],sticker:["Sticker de WhatsApp","Recorte cuadrado 512×512 en WebP dentro del límite de WhatsApp, fondo transparente o de color. Arma un paquete ZIP con varios."],story:["Texto en foto (historia)","Foto en 9:16 para estados e historias, con texto grande, franja, contorno o caja de color."],frame:["Marcos y globos","Marcos dibujados y globos de diálogo, pensamiento y grito para pegar en tu foto."],avatar:["Avatar y emoji","Arma un rostro: piel, ojos, boca, pelo y accesorio. Descarga como imagen o sticker."]},
+drop:"<strong>Toca para elegir una foto</strong> o arrástrala aquí",orBg:"O usa un fondo dibujado:",topText:"Texto de arriba",bottomText:"Texto de abajo",text:"Texto",size:"Tamaño del texto",color:"Color del texto",outline:"Contorno negro",downloadPng:"Descargar PNG",downloadJpg:"Descargar JPG",dragHint:"Arrastra los textos y la foto para ubicarlos. Desplázate o pellizca para acercar.",zoom:"Zoom de la foto",bg:"Fondo",transparent:"Transparente",solid:"Color sólido",bgColor:"Color de fondo",dlSticker:"Descargar sticker WebP 512×512",addPack:"Agregar al paquete",pack:"Paquete de stickers",dlZip:"Descargar paquete ZIP",packEmpty:"Aún no hay stickers en el paquete. Crea uno y toca “Agregar al paquete”.",remove:"quitar",stickerOk:function(kb){return "Sticker listo: 512×512, "+kb+" KB (límite de WhatsApp: 100 KB)."},packCount:function(n){return n+" sticker(s) en el paquete."},style:"Estilo del texto",stBand:"Franja",stOutline:"Contorno",stBox:"Caja",position:"Posición del texto",frameStyle:"Marco",balloonStyle:"Globo",balloonText:"Texto del globo",none:"Ninguno",skin:"Tono de piel",eyes:"Ojos",mouth:"Boca",hair:"Pelo",accessory:"Accesorio",random:"Sorpréndeme",dlStickerAvatar:"Descargar como sticker",exported:"Imagen descargada. ¡A disfrutar!",zipOk:"Paquete ZIP descargado. Descomprímelo y agrega los stickers en WhatsApp.",errImg:"No pude abrir esa imagen. Prueba con otra foto.",
+bgs:{sol:"Explosión",palco:"Escenario",praia:"Playa",noite:"Noche",quadrinhos:"Cómic",xadrez:"Cuadros pop"},
+frames:{none:"Ninguno",polaroid:"Polaroid",neon:"Neón",comic:"Cómic",fita:"Cinta adhesiva"},
+balloons:{fala:"Diálogo",pensamento:"Pensamiento",grito:"Grito",placa:"Cartelito"},
+faqTitle:"Preguntas frecuentes",aboutTitle:"Cómo funciona BambuMeme",
+about:"BambuMeme es un generador de memes online gratis que funciona directo en el navegador, sin registro y sin marca de agua. Para hacer un meme con foto, elige una imagen de tu dispositivo o uno de los fondos dibujados, escribe el texto de arriba y el de abajo en el estilo clásico y descarga en PNG o JPG. Para crear un sticker de WhatsApp gratis, recorta la foto en cuadrado: el sticker sale en WebP 512×512, ya dentro del límite de tamaño de WhatsApp, con fondo transparente o de color, y puedes juntar varios en un paquete ZIP. También puedes poner texto en una foto para estados e historias en formato 9:16, pegar marcos y globos de diálogo dibujados y armar un avatar o emoji personalizado. Como todo se procesa en tu dispositivo, ninguna foto se envía a ningún servidor.",
+faq:[["¿Cómo hacer un meme con foto gratis?","Abre el generador de memes, elige una foto o un fondo dibujado, escribe el texto de arriba y el de abajo, ajusta tamaño y color y descarga en PNG o JPG. Sin registro y sin marca de agua."],["¿Cómo crear un sticker de WhatsApp gratis?","En la herramienta de stickers, elige la foto, ajusta el recorte cuadrado y el texto y descarga el archivo WebP 512×512, ya dentro del límite de WhatsApp. Puedes agregar varios a un paquete ZIP."],["¿Hay que instalar una aplicación o registrarse?","No. BambuMeme funciona directo en el navegador del celular o la computadora, sin registro y sin instalar nada."],["¿Mis fotos se envían a algún servidor?","No. Todo el procesamiento ocurre en tu dispositivo, dentro del navegador. Ninguna foto sale de tu celular o computadora."],["¿Cuál es el tamaño correcto del sticker de WhatsApp?","512×512 píxeles en formato WebP, hasta 100 KB. BambuMeme ya exporta exactamente en ese tamaño y comprime para caber en el límite."]]}};
+var lang="pt";
+function detectLang(){var q=new URLSearchParams(location.search).get("lang");if(q&&I18N[q])return q;try{var s=localStorage.getItem("bambumeme-lang");if(s&&I18N[s])return s;}catch(e){}var n=(navigator.language||"en").slice(0,2).toLowerCase();return I18N[n]?n:"en";}
+function t(k){return I18N[lang][k];}
+function $(s,r){return (r||document).querySelector(s);}
+function el(tag,cls,html){var e=document.createElement(tag);if(cls)e.className=cls;if(html!=null)e.innerHTML=html;return e;}
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+
+/* ============ drawn backgrounds (no third-party images) ============ */
+function drawBg(ctx,w,h,kind){
+  var g,i,x,y;
+  if(kind==="sol"){ctx.fillStyle="#f59e0b";ctx.fillRect(0,0,w,h);ctx.fillStyle="#fbbf24";var cx=w/2,cy=h/2,R=Math.max(w,h);for(i=0;i<24;i+=2){var a1=i*Math.PI/12,a2=(i+1)*Math.PI/12;ctx.beginPath();ctx.moveTo(cx,cy);ctx.lineTo(cx+Math.cos(a1)*R,cy+Math.sin(a1)*R);ctx.lineTo(cx+Math.cos(a2)*R,cy+Math.sin(a2)*R);ctx.fill();}
+    ctx.fillStyle="#fff7e0";ctx.beginPath();ctx.arc(cx,cy,Math.min(w,h)*0.30,0,7);ctx.fill();ctx.strokeStyle="#92400e";ctx.lineWidth=Math.min(w,h)*0.012;ctx.stroke();
+    ctx.fillStyle="#3b0764";var er=Math.min(w,h)*0.028;ctx.beginPath();ctx.arc(cx-Math.min(w,h)*0.11,cy-Math.min(w,h)*0.05,er,0,7);ctx.arc(cx+Math.min(w,h)*0.11,cy-Math.min(w,h)*0.05,er,0,7);ctx.fill();
+    ctx.strokeStyle="#3b0764";ctx.lineWidth=Math.min(w,h)*0.02;ctx.lineCap="round";ctx.beginPath();ctx.arc(cx,cy+Math.min(w,h)*0.02,Math.min(w,h)*0.15,0.25*Math.PI,0.75*Math.PI);ctx.stroke();}
+  else if(kind==="palco"){g=ctx.createLinearGradient(0,0,0,h);g.addColorStop(0,"#7f1d1d");g.addColorStop(1,"#450a0a");ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+    ctx.fillStyle="#991b1b";for(x=0;x<w;x+=w/9){ctx.fillRect(x,0,w/18,h);}
+    g=ctx.createRadialGradient(w/2,h*0.62,10,w/2,h*0.62,Math.max(w,h)*0.55);g.addColorStop(0,"rgba(255,240,200,.95)");g.addColorStop(1,"rgba(255,240,200,0)");ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+    ctx.fillStyle="#78350f";ctx.fillRect(0,h*0.84,w,h*0.16);ctx.fillStyle="#92400e";for(y=h*0.84;y<h;y+=h*0.04)ctx.fillRect(0,y,w,2);
+    ctx.fillStyle="#fbbf24";ctx.beginPath();ctx.arc(w/2,h*0.60,Math.min(w,h)*0.16,0,7);ctx.fill();ctx.fillStyle="#111";ctx.fillRect(w/2-Math.min(w,h)*0.16,h*0.40,Math.min(w,h)*0.32,h*0.05);ctx.fillRect(w/2-Math.min(w,h)*0.10,h*0.28,Math.min(w,h)*0.20,h*0.13);}
+  else if(kind==="praia"){g=ctx.createLinearGradient(0,0,0,h*0.62);g.addColorStop(0,"#38bdf8");g.addColorStop(1,"#bae6fd");ctx.fillStyle=g;ctx.fillRect(0,0,w,h*0.62);
+    ctx.fillStyle="#fde047";ctx.beginPath();ctx.arc(w*0.82,h*0.16,Math.min(w,h)*0.10,0,7);ctx.fill();
+    ctx.fillStyle="#ffffff";[[0.2,0.16],[0.55,0.10]].forEach(function(p){ctx.beginPath();ctx.ellipse(w*p[0],h*p[1],w*0.11,h*0.045,0,0,7);ctx.ellipse(w*p[0]+w*0.07,h*p[1]+h*0.02,w*0.08,h*0.035,0,0,7);ctx.fill();});
+    ctx.fillStyle="#0ea5e9";ctx.fillRect(0,h*0.55,w,h*0.20);ctx.strokeStyle="rgba(255,255,255,.8)";ctx.lineWidth=3;for(i=0;i<5;i++){ctx.beginPath();for(x=0;x<=w;x+=8)ctx.lineTo(x,h*(0.58+i*0.04)+Math.sin(x/40+i)*4);ctx.stroke();}
+    ctx.fillStyle="#fde68a";ctx.fillRect(0,h*0.74,w,h*0.26);
+    ctx.fillStyle="#ef4444";ctx.beginPath();ctx.moveTo(w*0.5,h*0.42);ctx.lineTo(w*0.24,h*0.66);ctx.lineTo(w*0.76,h*0.66);ctx.closePath();ctx.fill();ctx.fillStyle="#fff";ctx.beginPath();ctx.moveTo(w*0.5,h*0.42);ctx.lineTo(w*0.40,h*0.66);ctx.lineTo(w*0.60,h*0.66);ctx.closePath();ctx.fill();
+    ctx.strokeStyle="#92400e";ctx.lineWidth=Math.max(4,w*0.008);ctx.beginPath();ctx.moveTo(w*0.5,h*0.64);ctx.lineTo(w*0.5,h*0.88);ctx.stroke();}
+  else if(kind==="noite"){g=ctx.createLinearGradient(0,0,0,h);g.addColorStop(0,"#0f172a");g.addColorStop(1,"#312e81");ctx.fillStyle=g;ctx.fillRect(0,0,w,h);
+    ctx.fillStyle="#fff";var seed=42;function rnd(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}
+    for(i=0;i<140;i++){ctx.globalAlpha=0.4+rnd()*0.6;ctx.beginPath();ctx.arc(rnd()*w,rnd()*h*0.8,1+rnd()*2.2,0,7);ctx.fill();}ctx.globalAlpha=1;
+    ctx.fillStyle="#fef9c3";ctx.beginPath();ctx.arc(w*0.78,h*0.20,Math.min(w,h)*0.11,0,7);ctx.fill();ctx.fillStyle="#1e1b4b";ctx.beginPath();ctx.arc(w*0.83,h*0.16,Math.min(w,h)*0.10,0,7);ctx.fill();
+    ctx.fillStyle="#111827";ctx.beginPath();ctx.moveTo(0,h);ctx.lineTo(0,h*0.78);ctx.lineTo(w*0.3,h*0.66);ctx.lineTo(w*0.55,h*0.80);ctx.lineTo(w*0.8,h*0.68);ctx.lineTo(w,h*0.80);ctx.lineTo(w,h);ctx.closePath();ctx.fill();
+    ctx.fillStyle="#fbbf24";for(i=0;i<26;i++){ctx.fillRect(rnd()*w,h*0.80+rnd()*h*0.16,4,5);}}
+  else if(kind==="quadrinhos"){ctx.fillStyle="#fef08a";ctx.fillRect(0,0,w,h);ctx.fillStyle="#facc15";var s=Math.min(w,h)/14;for(y=0;y<h+s;y+=s)for(x=((y/s)%2)*s/2;x<w+s;x+=s){ctx.beginPath();ctx.arc(x,y,s*0.22,0,7);ctx.fill();}
+    ctx.fillStyle="#ef4444";ctx.beginPath();var cx2=w/2,cy2=h/2,R2=Math.min(w,h)*0.42;for(i=0;i<24;i++){var a=i*Math.PI/12,r=i%2?R2*0.72:R2;var px=cx2+Math.cos(a)*r,py=cy2+Math.sin(a)*r;i?ctx.lineTo(px,py):ctx.moveTo(px,py);}ctx.closePath();ctx.fill();ctx.strokeStyle="#111";ctx.lineWidth=Math.min(w,h)*0.012;ctx.stroke();
+    ctx.fillStyle="#fff";ctx.beginPath();for(i=0;i<24;i++){var a3=i*Math.PI/12,r3=(i%2?R2*0.72:R2)*0.78;var qx=cx2+Math.cos(a3)*r3,qy=cy2+Math.sin(a3)*r3;i?ctx.lineTo(qx,qy):ctx.moveTo(qx,qy);}ctx.closePath();ctx.fill();}
+  else{var cols=["#7c3aed","#db2777","#f59e0b","#0ea5e9"];var n=6,cw=w/n,ch=h/n;for(y=0;y<n;y++)for(x=0;x<n;x++){ctx.fillStyle=cols[(x+y)%4];ctx.globalAlpha=(x+y)%2?0.85:0.45;ctx.fillRect(x*cw,y*ch,cw+1,ch+1);}ctx.globalAlpha=1;
+    ctx.fillStyle="rgba(255,255,255,.92)";ctx.beginPath();ctx.arc(w/2,h/2,Math.min(w,h)*0.30,0,7);ctx.fill();}
+}
+var BG_KEYS=["sol","palco","praia","noite","quadrinhos","xadrez"];
+
+/* ============ canvas helpers ============ */
+function wrapLines(ctx,text,maxW){var words=String(text).split(/\s+/).filter(Boolean);if(!words.length)return[];var lines=[],cur=words[0];for(var i=1;i<words.length;i++){var test=cur+" "+words[i];if(ctx.measureText(test).width<=maxW)cur=test;else{lines.push(cur);cur=words[i];}}lines.push(cur);return lines;}
+function drawMemeText(ctx,text,cx,cy,size,color,outline,maxW){
+  if(!text.trim())return;ctx.save();ctx.font="900 "+size+"px Impact,'Arial Black','Archivo',sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";
+  var lines=wrapLines(ctx,text.toUpperCase(),maxW),lh=size*1.08,y0=cy-(lines.length-1)*lh/2;
+  lines.forEach(function(ln,i){var y=y0+i*lh;if(outline){ctx.lineJoin="round";ctx.strokeStyle="#000";ctx.lineWidth=Math.max(3,size/7);ctx.strokeText(ln,cx,y);}ctx.fillStyle=color;ctx.fillText(ln,cx,y);});
+  ctx.restore();
+}
+function drawCover(ctx,img,w,h,zoom,ox,oy){
+  var scale=Math.max(w/img.naturalWidth,h/img.naturalHeight)*zoom;
+  var dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;
+  ctx.drawImage(img,(w-dw)/2+ox,(h-dh)/2+oy,dw,dh);
+}
+function downloadBlob(blob,name){var a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove();},4000);}
+function canvasBlob(cv,type,q){return new Promise(function(res){cv.toBlob(res,type,q);});}
+async function stickerBlob(cv){
+  var qs=[0.92,0.85,0.75,0.65,0.55,0.45,0.35,0.25],blob=null;
+  for(var i=0;i<qs.length;i++){blob=await canvasBlob(cv,"image/webp",qs[i]);if(blob&&blob.size<=100*1024)break;}
+  return blob;
+}
+/* minimal ZIP (STORE) writer */
+var CRC_TABLE=null;
+function crc32(bytes){if(!CRC_TABLE){CRC_TABLE=[];for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;CRC_TABLE[n]=c>>>0;}}var crc=0xFFFFFFFF;for(var i=0;i<bytes.length;i++)crc=CRC_TABLE[(crc^bytes[i])&0xFF]^(crc>>>8);return (crc^0xFFFFFFFF)>>>0;}
+async function makeZip(files){
+  var enc=new TextEncoder(),parts=[],central=[],offset=0;
+  for(var f=0;f<files.length;f++){
+    var name=enc.encode(files[f].name),data=new Uint8Array(await files[f].blob.arrayBuffer()),crc=crc32(data);
+    var head=new DataView(new ArrayBuffer(30));
+    head.setUint32(0,0x04034b50,true);head.setUint16(4,20,true);head.setUint16(8,0,true);
+    head.setUint32(14,crc,true);head.setUint32(18,data.length,true);head.setUint32(22,data.length,true);head.setUint16(26,name.length,true);
+    parts.push(new Uint8Array(head.buffer),name,data);
+    var cen=new DataView(new ArrayBuffer(46));
+    cen.setUint32(0,0x02014b50,true);cen.setUint16(4,20,true);cen.setUint16(6,20,true);
+    cen.setUint32(16,crc,true);cen.setUint32(20,data.length,true);cen.setUint32(24,data.length,true);
+    cen.setUint16(28,name.length,true);cen.setUint32(42,offset,true);
+    central.push(new Uint8Array(cen.buffer),name);
+    offset+=30+name.length+data.length;
+  }
+  var cenSize=central.reduce(function(s,p){return s+p.length;},0);
+  var end=new DataView(new ArrayBuffer(22));
+  end.setUint32(0,0x06054b50,true);end.setUint16(8,files.length,true);end.setUint16(10,files.length,true);
+  end.setUint32(12,cenSize,true);end.setUint32(16,offset,true);
+  return new Blob(parts.concat(central,[new Uint8Array(end.buffer)]),{type:"application/zip"});
+}
+function loadImageFile(file){return new Promise(function(res,rej){var url=URL.createObjectURL(file),img=new Image();img.onload=function(){res(img);};img.onerror=function(){URL.revokeObjectURL(url);rej(new Error("img"));};img.src=url;});}
+
+/* drop zone + file input builder */
+function photoPicker(onImg,msgEl){
+  var wrap=el("div","field");
+  var drop=el("button","drop",t("drop"));drop.type="button";
+  var input=el("input");input.type="file";input.accept="image/*";input.hidden=true;
+  drop.addEventListener("click",function(){input.click();});
+  ["dragover","dragenter"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.add("over");});});
+  ["dragleave","drop"].forEach(function(ev){drop.addEventListener(ev,function(e){e.preventDefault();drop.classList.remove("over");});});
+  drop.addEventListener("drop",function(e){var f=e.dataTransfer.files&&e.dataTransfer.files[0];if(f)handle(f);});
+  input.addEventListener("change",function(){if(input.files[0])handle(input.files[0]);input.value="";});
+  async function handle(f){try{var img=await loadImageFile(f);onImg(img);}catch(e){if(msgEl){msgEl.textContent=t("errImg");msgEl.className="msg err";}}}
+  wrap.appendChild(drop);wrap.appendChild(input);
+  return wrap;
+}
+function optRow(options,value,onPick){
+  var row=el("div","opt-row");
+  options.forEach(function(o){
+    var b=el("button","opt",esc(o.label));b.type="button";b.setAttribute("aria-pressed",o.value===value?"true":"false");
+    b.addEventListener("click",function(){row.querySelectorAll(".opt").forEach(function(x){x.setAttribute("aria-pressed","false");});b.setAttribute("aria-pressed","true");onPick(o.value);});
+    row.appendChild(b);
+  });
+  return row;
+}
+function field(labelText,control){var f=el("div","field");var l=el("label","flabel",esc(labelText));f.appendChild(l);f.appendChild(control);return f;}
+function textInput(val,ph){var i=el("input");i.type="text";i.value=val||"";if(ph)i.placeholder=ph;return i;}
+function rangeInput(min,max,val,step){var i=el("input");i.type="range";i.min=min;i.max=max;i.value=val;i.step=step||1;return i;}
+function colorInput(val){var i=el("input");i.type="color";i.value=val;return i;}
+function msgBox(){return el("p","msg");}
+function setMsg(m,text,ok){m.textContent=text;m.className="msg "+(ok?"ok":"err");}
+
+/* drag + pinch/wheel on canvas; zones: [{x,y,r,onMove}] in canvas coords, onZoom(factor) optional, onPan(dx,dy) fallback */
+function makeDraggable(cv,zonesFn,onZoom,onPan){
+  var pointers=new Map(),lastDist=0,active=null,lastPos=null;
+  function pos(e){var r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*cv.width/r.width,y:(e.clientY-r.top)*cv.height/r.height};}
+  cv.addEventListener("pointerdown",function(e){cv.setPointerCapture(e.pointerId);var p=pos(e);pointers.set(e.pointerId,p);lastPos=p;
+    if(pointers.size===1){active=null;var zs=zonesFn();for(var i=0;i<zs.length;i++){var z=zs[i];if(Math.abs(p.x-z.x)<=z.rx&&Math.abs(p.y-z.y)<=z.ry){active=z;break;}}}
+    if(pointers.size===2){var pts=[...pointers.values()];lastDist=Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y);active=null;}
+  });
+  cv.addEventListener("pointermove",function(e){if(!pointers.has(e.pointerId))return;var p=pos(e);pointers.set(e.pointerId,p);
+    if(pointers.size===2&&onZoom){var pts=[...pointers.values()];var d=Math.hypot(pts[0].x-pts[1].x,pts[0].y-pts[1].y);if(lastDist>0)onZoom(d/lastDist);lastDist=d;lastPos=p;return;}
+    if(lastPos){var dx=p.x-lastPos.x,dy=p.y-lastPos.y;if(active)active.onMove(dx,dy);else if(onPan)onPan(dx,dy);}
+    lastPos=p;
+  });
+  function end(e){pointers.delete(e.pointerId);if(pointers.size===0){active=null;lastPos=null;}}
+  cv.addEventListener("pointerup",end);cv.addEventListener("pointercancel",end);
+  if(onZoom)cv.addEventListener("wheel",function(e){e.preventDefault();onZoom(e.deltaY<0?1.08:0.92);},{passive:false});
+}
+
+/* ============ shared editor scaffold ============ */
+function editorScaffold(w,h,noHint){
+  var root=el("div","editor");
+  var stage=el("div","stage");
+  var cv=el("canvas");cv.width=w;cv.height=h;
+  var hint=el("p","hint",esc(t("dragHint")));
+  stage.appendChild(cv);if(!noHint)stage.appendChild(hint);
+  var side=el("div");
+  root.appendChild(stage);root.appendChild(side);
+  return{root:root,cv:cv,ctx:cv.getContext("2d"),side:side};
+}
+function bgPicker(state,draw){
+  var f=el("div","field");
+  f.appendChild(el("label","flabel",esc(t("orBg"))));
+  f.appendChild(optRow(BG_KEYS.map(function(k){return{value:k,label:t("bgs")[k]};}),state.bg,function(v){state.bg=v;state.img=null;draw();}));
+  return f;
+}
+
+/* ============ 1) Meme ============ */
+function toolMeme(body){
+  var S={img:null,bg:"sol",top:"QUANDO EU DIGO",bottom:"SÓ MAIS CINCO MINUTINHOS",size:64,color:"#ffffff",outline:true,zoom:1,ox:0,oy:0,tx:450,ty:80,bx:450,by:820};
+  var ed=editorScaffold(900,900),ctx=ed.ctx,msg=msgBox();
+  function draw(){
+    ctx.clearRect(0,0,900,900);
+    if(S.img)drawCover(ctx,S.img,900,900,S.zoom,S.ox,S.oy);else drawBg(ctx,900,900,S.bg);
+    drawMemeText(ctx,S.top,S.tx,S.ty,S.size,S.color,S.outline,840);
+    drawMemeText(ctx,S.bottom,S.bx,S.by,S.size,S.color,S.outline,840);
+  }
+  var panel=el("div","panel");
+  panel.appendChild(photoPicker(function(img){S.img=img;S.zoom=1;S.ox=0;S.oy=0;draw();},msg));
+  panel.appendChild(bgPicker(S,draw));
+  var topIn=textInput(S.top),botIn=textInput(S.bottom);
+  topIn.addEventListener("input",function(){S.top=topIn.value;draw();});
+  botIn.addEventListener("input",function(){S.bottom=botIn.value;draw();});
+  panel.appendChild(field(t("topText"),topIn));
+  panel.appendChild(field(t("bottomText"),botIn));
+  var sizeIn=rangeInput(28,130,S.size);
+  sizeIn.addEventListener("input",function(){S.size=+sizeIn.value;draw();});
+  panel.appendChild(field(t("size"),sizeIn));
+  var colIn=colorInput(S.color);
+  colIn.addEventListener("input",function(){S.color=colIn.value;draw();});
+  var outBtn=el("button","opt",esc(t("outline")));outBtn.type="button";outBtn.setAttribute("aria-pressed","true");
+  outBtn.addEventListener("click",function(){S.outline=!S.outline;outBtn.setAttribute("aria-pressed",S.outline?"true":"false");draw();});
+  var crow=el("div","row");crow.appendChild(colIn);crow.appendChild(outBtn);
+  panel.appendChild(field(t("color"),crow));
+  var zoomIn=rangeInput(50,300,100);
+  zoomIn.addEventListener("input",function(){S.zoom=+zoomIn.value/100;draw();});
+  panel.appendChild(field(t("zoom"),zoomIn));
+  var dlRow=el("div","row");
+  var bPng=el("button","btn primary grow",esc(t("downloadPng")));bPng.type="button";
+  var bJpg=el("button","btn sun grow",esc(t("downloadJpg")));bJpg.type="button";
+  bPng.addEventListener("click",async function(){downloadBlob(await canvasBlob(ed.cv,"image/png"),"bambumeme-meme.png");setMsg(msg,t("exported"),true);});
+  bJpg.addEventListener("click",async function(){downloadBlob(await canvasBlob(ed.cv,"image/jpeg",0.92),"bambumeme-meme.jpg");setMsg(msg,t("exported"),true);});
+  dlRow.appendChild(bPng);dlRow.appendChild(bJpg);
+  panel.appendChild(dlRow);panel.appendChild(msg);
+  ed.side.appendChild(panel);
+  makeDraggable(ed.cv,function(){return[
+    {x:S.tx,y:S.ty,rx:430,ry:S.size*0.9,onMove:function(dx,dy){S.tx+=dx;S.ty+=dy;draw();}},
+    {x:S.bx,y:S.by,rx:430,ry:S.size*0.9,onMove:function(dx,dy){S.bx+=dx;S.by+=dy;draw();}}];},
+    function(f){S.zoom=Math.min(4,Math.max(0.3,S.zoom*f));zoomIn.value=S.zoom*100;draw();},
+    function(dx,dy){S.ox+=dx;S.oy+=dy;draw();});
+  body.appendChild(ed.root);draw();
+}
+
+/* ============ 2) WhatsApp sticker ============ */
+var stickerPack=[];
+function toolSticker(body){
+  var S={img:null,bg:"quadrinhos",text:"",size:64,color:"#ffffff",zoom:1,ox:0,oy:0,tx:256,ty:448,bgMode:"transparent",bgColor:"#7c3aed"};
+  var ed=editorScaffold(512,512),ctx=ed.ctx,msg=msgBox();
+  function draw(){
+    ctx.clearRect(0,0,512,512);
+    if(S.bgMode==="solid"){ctx.fillStyle=S.bgColor;ctx.fillRect(0,0,512,512);}
+    if(S.img){
+      if(S.bgMode==="transparent"){
+        /* rounded sticker cut with white border */
+        var m=26;ctx.save();
+        ctx.beginPath();ctx.roundRect(m,m,512-2*m,512-2*m,70);ctx.clip();
+        drawCover(ctx,S.img,512,512,S.zoom,S.ox,S.oy);
+        ctx.restore();
+        ctx.beginPath();ctx.roundRect(m,m,512-2*m,512-2*m,70);ctx.strokeStyle="#ffffff";ctx.lineWidth=16;ctx.stroke();
+      }else drawCover(ctx,S.img,512,512,S.zoom,S.ox,S.oy);
+    }else if(S.bgMode==="transparent"){ctx.save();ctx.beginPath();ctx.roundRect(26,26,460,460,70);ctx.clip();drawBg(ctx,512,512,S.bg);ctx.restore();ctx.beginPath();ctx.roundRect(26,26,460,460,70);ctx.strokeStyle="#ffffff";ctx.lineWidth=16;ctx.stroke();}
+    else drawBg(ctx,512,512,S.bg);
+    drawMemeText(ctx,S.text,S.tx,S.ty,S.size,S.color,true,470);
+  }
+  var panel=el("div","panel");
+  panel.appendChild(photoPicker(function(img){S.img=img;S.zoom=1;S.ox=0;S.oy=0;draw();},msg));
+  panel.appendChild(bgPicker(S,draw));
+  var bgModeRow=optRow([{value:"transparent",label:t("transparent")},{value:"solid",label:t("solid")}],S.bgMode,function(v){S.bgMode=v;draw();});
+  panel.appendChild(field(t("bg"),bgModeRow));
+  var bgCol=colorInput(S.bgColor);
+  bgCol.addEventListener("input",function(){S.bgColor=bgCol.value;if(S.bgMode!=="solid")S.bgMode="solid";draw();});
+  panel.appendChild(field(t("bgColor"),bgCol));
+  var txtIn=textInput(S.text);
+  txtIn.addEventListener("input",function(){S.text=txtIn.value;draw();});
+  panel.appendChild(field(t("text"),txtIn));
+  var sizeIn=rangeInput(28,110,S.size);
+  sizeIn.addEventListener("input",function(){S.size=+sizeIn.value;draw();});
+  panel.appendChild(field(t("size"),sizeIn));
+  var colIn=colorInput(S.color);
+  colIn.addEventListener("input",function(){S.color=colIn.value;draw();});
+  panel.appendChild(field(t("color"),colIn));
+  var zoomIn=rangeInput(50,300,100);
+  zoomIn.addEventListener("input",function(){S.zoom=+zoomIn.value/100;draw();});
+  panel.appendChild(field(t("zoom"),zoomIn));
+  var bDl=el("button","btn primary block",esc(t("dlSticker")));bDl.type="button";
+  bDl.addEventListener("click",async function(){var b=await stickerBlob(ed.cv);downloadBlob(b,"bambumeme-figurinha.webp");setMsg(msg,t("stickerOk")(Math.max(1,Math.round(b.size/1024))),true);});
+  var bAdd=el("button","btn block",esc(t("addPack")));bAdd.type="button";bAdd.style.marginTop="10px";
+  panel.appendChild(bDl);panel.appendChild(bAdd);panel.appendChild(msg);
+  ed.side.appendChild(panel);
+
+  var packPanel=el("div","panel");
+  packPanel.appendChild(el("label","flabel",esc(t("pack"))));
+  var packMsg=el("p","msg");var packDiv=el("div","pack");
+  var bZip=el("button","btn sun block",esc(t("dlZip")));bZip.type="button";
+  function renderPack(){
+    packDiv.innerHTML="";
+    stickerPack.forEach(function(item,i){
+      var fig=el("figure");
+      var im=el("img");im.src=item.url;im.alt="Figurinha "+(i+1);
+      var rm=el("button",null,esc(t("remove")));rm.type="button";
+      rm.addEventListener("click",function(){URL.revokeObjectURL(item.url);stickerPack.splice(i,1);renderPack();});
+      fig.appendChild(im);fig.appendChild(rm);packDiv.appendChild(fig);
+    });
+    packMsg.textContent=stickerPack.length?t("packCount")(stickerPack.length):t("packEmpty");
+    packMsg.className="msg";
+    bZip.disabled=!stickerPack.length;
+  }
+  bAdd.addEventListener("click",async function(){
+    var b=await stickerBlob(ed.cv);
+    stickerPack.push({blob:b,url:URL.createObjectURL(b)});
+    renderPack();setMsg(msg,t("packCount")(stickerPack.length),true);
+  });
+  bZip.addEventListener("click",async function(){
+    var files=stickerPack.map(function(item,i){return{name:"figurinha-"+String(i+1).padStart(2,"0")+".webp",blob:item.blob};});
+    downloadBlob(await makeZip(files),"bambumeme-figurinhas.zip");
+    setMsg(packMsg,t("zipOk"),true);
+  });
+  packPanel.appendChild(packDiv);packPanel.appendChild(packMsg);packPanel.appendChild(bZip);
+  ed.side.appendChild(packPanel);
+  makeDraggable(ed.cv,function(){return S.text?[{x:S.tx,y:S.ty,rx:250,ry:S.size*0.9,onMove:function(dx,dy){S.tx+=dx;S.ty+=dy;draw();}}]:[];},
+    function(f){S.zoom=Math.min(4,Math.max(0.3,S.zoom*f));zoomIn.value=S.zoom*100;draw();},
+    function(dx,dy){S.ox+=dx;S.oy+=dy;draw();});
+  body.appendChild(ed.root);draw();renderPack();
+}
+
+/* ============ 3) Story 9:16 ============ */
+function toolStory(body){
+  var S={img:null,bg:"noite",text:"Bom dia!",size:84,color:"#ffffff",style:"band",pos:78,zoom:1,ox:0,oy:0};
+  var ed=editorScaffold(540,960),ctx=ed.ctx,msg=msgBox();
+  function drawOn(c,w,h){
+    var k=w/540;
+    c.clearRect(0,0,w,h);
+    if(S.img)drawCover(c,S.img,w,h,S.zoom,S.ox*k,S.oy*k);else drawBg(c,w,h,S.bg);
+    if(!S.text.trim())return;
+    c.save();c.font="800 "+(S.size*k)+"px Archivo,'IBM Plex Sans',sans-serif";c.textAlign="center";c.textBaseline="middle";
+    var lines=wrapLines(c,S.text,w*0.86),lh=S.size*k*1.15,cy=h*S.pos/100,y0=cy-(lines.length-1)*lh/2;
+    if(S.style==="band"){c.fillStyle="rgba(0,0,0,.55)";c.fillRect(0,cy-(lines.length*lh)/2-18*k,w,lines.length*lh+36*k);}
+    if(S.style==="box"){
+      var maxW=0;lines.forEach(function(ln){maxW=Math.max(maxW,c.measureText(ln).width);});
+      c.fillStyle="#7c3aed";c.beginPath();c.roundRect(w/2-maxW/2-26*k,cy-(lines.length*lh)/2-18*k,maxW+52*k,lines.length*lh+36*k,22*k);c.fill();
+    }
+    lines.forEach(function(ln,i){var y=y0+i*lh;
+      if(S.style==="outline"){c.lineJoin="round";c.strokeStyle="#000";c.lineWidth=Math.max(3,S.size*k/7);c.strokeText(ln,w/2,y);}
+      c.fillStyle=S.color;c.fillText(ln,w/2,y);});
+    c.restore();
+  }
+  function draw(){drawOn(ctx,540,960);}
+  var panel=el("div","panel");
+  panel.appendChild(photoPicker(function(img){S.img=img;S.zoom=1;S.ox=0;S.oy=0;draw();},msg));
+  panel.appendChild(bgPicker(S,draw));
+  var txtIn=el("textarea","txt");txtIn.value=S.text;
+  txtIn.addEventListener("input",function(){S.text=txtIn.value;draw();});
+  panel.appendChild(field(t("text"),txtIn));
+  panel.appendChild(field(t("style"),optRow([{value:"band",label:t("stBand")},{value:"outline",label:t("stOutline")},{value:"box",label:t("stBox")}],S.style,function(v){S.style=v;draw();})));
+  var sizeIn=rangeInput(36,150,S.size);
+  sizeIn.addEventListener("input",function(){S.size=+sizeIn.value;draw();});
+  panel.appendChild(field(t("size"),sizeIn));
+  var posIn=rangeInput(8,94,S.pos);
+  posIn.addEventListener("input",function(){S.pos=+posIn.value;draw();});
+  panel.appendChild(field(t("position"),posIn));
+  var colIn=colorInput(S.color);
+  colIn.addEventListener("input",function(){S.color=colIn.value;draw();});
+  panel.appendChild(field(t("color"),colIn));
+  var zoomIn=rangeInput(50,300,100);
+  zoomIn.addEventListener("input",function(){S.zoom=+zoomIn.value/100;draw();});
+  panel.appendChild(field(t("zoom"),zoomIn));
+  var bDl=el("button","btn primary block",esc(t("downloadPng")+" 1080×1920"));bDl.type="button";
+  bDl.addEventListener("click",async function(){
+    var out=el("canvas");out.width=1080;out.height=1920;
+    drawOn(out.getContext("2d"),1080,1920);
+    downloadBlob(await canvasBlob(out,"image/png"),"bambumeme-story.png");
+    setMsg(msg,t("exported"),true);
+  });
+  panel.appendChild(bDl);panel.appendChild(msg);
+  ed.side.appendChild(panel);
+  makeDraggable(ed.cv,function(){return[{x:270,y:960*S.pos/100,rx:270,ry:120,onMove:function(dx,dy){S.pos=Math.min(94,Math.max(8,S.pos+dy/9.6));posIn.value=S.pos;draw();}}];},
+    function(f){S.zoom=Math.min(4,Math.max(0.3,S.zoom*f));zoomIn.value=S.zoom*100;draw();},
+    function(dx,dy){S.ox+=dx;S.oy+=dy;draw();});
+  body.appendChild(ed.root);draw();
+}
+
+/* ============ 4) Frames & balloons ============ */
+function drawFrame(ctx,w,h,kind){
+  var i,x,y;
+  if(kind==="polaroid"){
+    ctx.strokeStyle="#ffffff";ctx.lineWidth=w*0.055;ctx.strokeRect(w*0.0275,w*0.0275,w*0.945,h-w*0.055);
+    ctx.fillStyle="#ffffff";ctx.fillRect(0,h-w*0.16,w,w*0.16);
+    ctx.strokeStyle="rgba(0,0,0,.12)";ctx.lineWidth=2;ctx.strokeRect(1,1,w-2,h-2);
+  }else if(kind==="neon"){
+    ctx.save();ctx.shadowColor="#d946ef";ctx.shadowBlur=w*0.045;
+    ctx.strokeStyle="#f0abfc";ctx.lineWidth=w*0.016;ctx.beginPath();ctx.roundRect(w*0.035,w*0.035,w*0.93,h-w*0.07,w*0.05);ctx.stroke();
+    ctx.shadowColor="#22d3ee";ctx.strokeStyle="#a5f3fc";ctx.beginPath();ctx.roundRect(w*0.065,w*0.065,w*0.87,h-w*0.13,w*0.04);ctx.stroke();ctx.restore();
+  }else if(kind==="comic"){
+    ctx.strokeStyle="#111";ctx.lineWidth=w*0.02;ctx.strokeRect(w*0.01,w*0.01,w*0.98,h-w*0.02);
+    ctx.fillStyle="#ef4444";var s=w/16;
+    for(x=s/2;x<w;x+=s){ctx.beginPath();ctx.arc(x,s/2,s*0.30,0,7);ctx.arc(x,h-s/2,s*0.30,0,7);ctx.fill();}
+    for(y=s*1.5;y<h-s;y+=s){ctx.beginPath();ctx.arc(s/2,y,s*0.30,0,7);ctx.arc(w-s/2,y,s*0.30,0,7);ctx.fill();}
+  }else if(kind==="fita"){
+    ctx.fillStyle="rgba(253,224,171,.88)";
+    [[0.10,0.045,-0.6],[0.90,0.045,0.6],[0.10,0.955,0.6],[0.90,0.955,-0.6]].forEach(function(p){
+      ctx.save();ctx.translate(w*p[0],h*p[1]);ctx.rotate(p[2]);ctx.fillRect(-w*0.13,-h*0.032,w*0.26,h*0.064);ctx.restore();});
+    ctx.strokeStyle="rgba(255,255,255,.9)";ctx.lineWidth=w*0.012;ctx.strokeRect(w*0.006,w*0.006,w*0.988,h-w*0.012);
+  }
+}
+function drawBalloon(ctx,text,cx,cy,kind,size){
+  ctx.save();ctx.font="700 "+size+"px Archivo,'IBM Plex Sans',sans-serif";ctx.textAlign="center";ctx.textBaseline="middle";
+  var lines=wrapLines(ctx,text||"…",300),lh=size*1.18,maxW=0;
+  lines.forEach(function(ln){maxW=Math.max(maxW,ctx.measureText(ln).width);});
+  var bw=Math.max(150,maxW+64),bh=lines.length*lh+52;
+  ctx.lineWidth=5;ctx.strokeStyle="#111";ctx.fillStyle="#ffffff";
+  if(kind==="grito"){
+    ctx.fillStyle="#fde047";ctx.beginPath();
+    for(var i=0;i<28;i++){var a=i*Math.PI/14,r=i%2?0.78:1;var px=cx+Math.cos(a)*bw*0.62*r,py=cy+Math.sin(a)*bh*0.78*r;i?ctx.lineTo(px,py):ctx.moveTo(px,py);}
+    ctx.closePath();ctx.fill();ctx.stroke();
+  }else if(kind==="placa"){
+    ctx.fillStyle="#92400e";ctx.fillRect(cx-9,cy+bh/2-6,18,110);
+    ctx.fillStyle="#fef3c7";ctx.beginPath();ctx.roundRect(cx-bw/2,cy-bh/2,bw,bh,14);ctx.fill();ctx.stroke();
+  }else if(kind==="pensamento"){
+    ctx.beginPath();ctx.ellipse(cx,cy,bw/2,bh/2+14,0,0,7);ctx.fill();ctx.stroke();
+    [[-bw*0.30,bh*0.62,26],[-bw*0.42,bh*0.86,17],[-bw*0.50,bh*1.05,11]].forEach(function(p){ctx.beginPath();ctx.arc(cx+p[0],cy+p[1],p[2],0,7);ctx.fill();ctx.stroke();});
+  }else{
+    ctx.beginPath();ctx.roundRect(cx-bw/2,cy-bh/2,bw,bh,34);ctx.fill();ctx.stroke();
+    ctx.beginPath();ctx.moveTo(cx-bw*0.18,cy+bh/2-4);ctx.lineTo(cx-bw*0.34,cy+bh/2+74);ctx.lineTo(cx+bw*0.02,cy+bh/2-4);ctx.closePath();ctx.fill();
+    ctx.beginPath();ctx.moveTo(cx-bw*0.18,cy+bh/2-2);ctx.lineTo(cx-bw*0.34,cy+bh/2+74);ctx.lineTo(cx+bw*0.02,cy+bh/2-2);ctx.stroke();
+  }
+  ctx.fillStyle="#111";
+  var y0=cy-(lines.length-1)*lh/2;
+  lines.forEach(function(ln,i){ctx.fillText(ln,cx,y0+i*lh);});
+  ctx.restore();
+  return{bw:bw,bh:bh};
+}
+function toolFrame(body){
+  var S={img:null,bg:"praia",frame:"polaroid",balloon:"fala",text:"Eu avisei!",size:40,zoom:1,ox:0,oy:0,bx:620,by:240};
+  var ed=editorScaffold(900,900),ctx=ed.ctx,msg=msgBox();
+  function draw(){
+    ctx.clearRect(0,0,900,900);
+    if(S.img)drawCover(ctx,S.img,900,900,S.zoom,S.ox,S.oy);else drawBg(ctx,900,900,S.bg);
+    drawBalloon(ctx,S.text,S.bx,S.by,S.balloon,S.size);
+    drawFrame(ctx,900,900,S.frame);
+  }
+  var panel=el("div","panel");
+  panel.appendChild(photoPicker(function(img){S.img=img;S.zoom=1;S.ox=0;S.oy=0;draw();},msg));
+  panel.appendChild(bgPicker(S,draw));
+  panel.appendChild(field(t("frameStyle"),optRow(["none","polaroid","neon","comic","fita"].map(function(k){return{value:k,label:t("frames")[k]};}),S.frame,function(v){S.frame=v;draw();})));
+  panel.appendChild(field(t("balloonStyle"),optRow(["fala","pensamento","grito","placa"].map(function(k){return{value:k,label:t("balloons")[k]};}),S.balloon,function(v){S.balloon=v;draw();})));
+  var txtIn=textInput(S.text);
+  txtIn.addEventListener("input",function(){S.text=txtIn.value;draw();});
+  panel.appendChild(field(t("balloonText"),txtIn));
+  var sizeIn=rangeInput(24,72,S.size);
+  sizeIn.addEventListener("input",function(){S.size=+sizeIn.value;draw();});
+  panel.appendChild(field(t("size"),sizeIn));
+  var zoomIn=rangeInput(50,300,100);
+  zoomIn.addEventListener("input",function(){S.zoom=+zoomIn.value/100;draw();});
+  panel.appendChild(field(t("zoom"),zoomIn));
+  var dlRow=el("div","row");
+  var bPng=el("button","btn primary grow",esc(t("downloadPng")));bPng.type="button";
+  var bJpg=el("button","btn sun grow",esc(t("downloadJpg")));bJpg.type="button";
+  bPng.addEventListener("click",async function(){downloadBlob(await canvasBlob(ed.cv,"image/png"),"bambumeme-moldura.png");setMsg(msg,t("exported"),true);});
+  bJpg.addEventListener("click",async function(){downloadBlob(await canvasBlob(ed.cv,"image/jpeg",0.92),"bambumeme-moldura.jpg");setMsg(msg,t("exported"),true);});
+  dlRow.appendChild(bPng);dlRow.appendChild(bJpg);
+  panel.appendChild(dlRow);panel.appendChild(msg);
+  ed.side.appendChild(panel);
+  makeDraggable(ed.cv,function(){return[{x:S.bx,y:S.by,rx:260,ry:170,onMove:function(dx,dy){S.bx+=dx;S.by+=dy;draw();}}];},
+    function(f){S.zoom=Math.min(4,Math.max(0.3,S.zoom*f));zoomIn.value=S.zoom*100;draw();},
+    function(dx,dy){S.ox+=dx;S.oy+=dy;draw();});
+  body.appendChild(ed.root);draw();
+}
+
+/* ============ 5) Avatar builder ============ */
+var SKINS=["#ffe0bd","#f1c27d","#e0ac69","#c68642","#8d5524","#5c3a21"];
+var AV_BG=["#ede4fd","#fde68a","#bae6fd","#bbf7d0","#fbcfe8","#ffffff"];
+function drawAvatar(ctx,w,h,S){
+  ctx.clearRect(0,0,w,h);
+  if(S.bg){ctx.fillStyle=S.bg;ctx.fillRect(0,0,w,h);}
+  var cx=w/2,cy=h*0.52,R=Math.min(w,h)*0.34;
+  /* shoulders */
+  ctx.fillStyle=S.shirt;ctx.beginPath();ctx.ellipse(cx,h*1.02,R*1.25,R*0.85,0,Math.PI,0);ctx.fill();
+  /* ears + face */
+  ctx.fillStyle=S.skin;
+  ctx.beginPath();ctx.arc(cx-R,cy,R*0.16,0,7);ctx.arc(cx+R,cy,R*0.16,0,7);ctx.fill();
+  ctx.beginPath();ctx.arc(cx,cy,R,0,7);ctx.fill();
+  /* blush */
+  ctx.fillStyle="rgba(244,114,182,.45)";
+  ctx.beginPath();ctx.ellipse(cx-R*0.58,cy+R*0.30,R*0.17,R*0.10,0,0,7);ctx.ellipse(cx+R*0.58,cy+R*0.30,R*0.17,R*0.10,0,0,7);ctx.fill();
+  var ex=R*0.36,ey=cy-R*0.10;
+  ctx.strokeStyle="#26202b";ctx.fillStyle="#26202b";ctx.lineCap="round";
+  if(S.eyes==="normal"){ctx.beginPath();ctx.arc(cx-ex,ey,R*0.085,0,7);ctx.arc(cx+ex,ey,R*0.085,0,7);ctx.fill();
+    ctx.fillStyle="#fff";ctx.beginPath();ctx.arc(cx-ex+R*0.03,ey-R*0.03,R*0.028,0,7);ctx.arc(cx+ex+R*0.03,ey-R*0.03,R*0.028,0,7);ctx.fill();}
+  else if(S.eyes==="feliz"){ctx.lineWidth=R*0.07;[-ex,ex].forEach(function(dx){ctx.beginPath();ctx.arc(cx+dx,ey+R*0.06,R*0.16,Math.PI*1.08,Math.PI*1.92);ctx.stroke();});}
+  else if(S.eyes==="piscando"){ctx.beginPath();ctx.arc(cx-ex,ey,R*0.085,0,7);ctx.fill();ctx.lineWidth=R*0.07;ctx.beginPath();ctx.moveTo(cx+ex-R*0.15,ey);ctx.lineTo(cx+ex+R*0.15,ey);ctx.stroke();}
+  else if(S.eyes==="coracao"){ctx.fillStyle="#e11d48";[-ex,ex].forEach(function(dx){var s=R*0.17,x=cx+dx,y=ey;ctx.beginPath();ctx.moveTo(x,y+s*0.9);ctx.bezierCurveTo(x-s*1.4,y-s*0.1,x-s*0.7,y-s*1.1,x,y-s*0.35);ctx.bezierCurveTo(x+s*0.7,y-s*1.1,x+s*1.4,y-s*0.1,x,y+s*0.9);ctx.fill();});}
+  else{ctx.fillStyle="#f59e0b";[-ex,ex].forEach(function(dx){ctx.beginPath();for(var i=0;i<10;i++){var a=-Math.PI/2+i*Math.PI/5,r=i%2?R*0.09:R*0.20;var px=cx+dx+Math.cos(a)*r,py=ey+Math.sin(a)*r;i?ctx.lineTo(px,py):ctx.moveTo(px,py);}ctx.closePath();ctx.fill();});}
+  /* brows + nose */
+  ctx.strokeStyle="rgba(38,32,43,.75)";ctx.lineWidth=R*0.05;
+  [-ex,ex].forEach(function(dx){ctx.beginPath();ctx.arc(cx+dx,ey-R*0.16,R*0.17,Math.PI*1.15,Math.PI*1.85);ctx.stroke();});
+  ctx.strokeStyle="rgba(0,0,0,.28)";ctx.lineWidth=R*0.045;
+  ctx.beginPath();ctx.moveTo(cx+R*0.03,cy+R*0.12);ctx.quadraticCurveTo(cx+R*0.11,cy+R*0.26,cx,cy+R*0.30);ctx.stroke();
+  /* mouth */
+  var my=cy+R*0.52;ctx.strokeStyle="#26202b";ctx.fillStyle="#7f1d1d";ctx.lineWidth=R*0.07;
+  if(S.mouth==="sorriso"){ctx.beginPath();ctx.arc(cx,my-R*0.10,R*0.34,Math.PI*0.12,Math.PI*0.88);ctx.stroke();}
+  else if(S.mouth==="gargalhada"){ctx.beginPath();ctx.arc(cx,my-R*0.14,R*0.36,0,Math.PI);ctx.closePath();ctx.fill();
+    ctx.fillStyle="#fff";ctx.fillRect(cx-R*0.36,my-R*0.14,R*0.72,R*0.13);
+    ctx.fillStyle="#f472b6";ctx.beginPath();ctx.ellipse(cx,my+R*0.16,R*0.20,R*0.09,0,0,7);ctx.fill();}
+  else if(S.mouth==="lingua"){ctx.beginPath();ctx.arc(cx,my-R*0.12,R*0.30,Math.PI*0.1,Math.PI*0.9);ctx.stroke();
+    ctx.fillStyle="#f472b6";ctx.beginPath();ctx.roundRect(cx-R*0.13,my+R*0.02,R*0.26,R*0.34,R*0.13);ctx.fill();ctx.strokeStyle="rgba(0,0,0,.2)";ctx.lineWidth=R*0.03;ctx.beginPath();ctx.moveTo(cx,my+R*0.08);ctx.lineTo(cx,my+R*0.30);ctx.stroke();}
+  else if(S.mouth==="surpreso"){ctx.fillStyle="#7f1d1d";ctx.beginPath();ctx.ellipse(cx,my,R*0.16,R*0.22,0,0,7);ctx.fill();}
+  else{ctx.beginPath();ctx.moveTo(cx-R*0.22,my);ctx.lineTo(cx+R*0.22,my);ctx.stroke();}
+  /* hair */
+  ctx.fillStyle=S.hairColor;
+  if(S.hair==="curto"){ctx.beginPath();ctx.arc(cx,cy-R*0.10,R*1.02,Math.PI*1.02,Math.PI*1.98);ctx.quadraticCurveTo(cx,cy-R*0.62,cx-R*1.0,cy-R*0.18);ctx.closePath();ctx.fill();}
+  else if(S.hair==="moicano"){ctx.beginPath();ctx.moveTo(cx-R*0.20,cy-R*0.82);ctx.quadraticCurveTo(cx,cy-R*1.75,cx+R*0.20,cy-R*0.82);ctx.quadraticCurveTo(cx,cy-R*0.62,cx-R*0.20,cy-R*0.82);ctx.fill();}
+  else if(S.hair==="longo"){ctx.beginPath();ctx.arc(cx,cy-R*0.06,R*1.10,Math.PI*0.95,Math.PI*2.05);ctx.lineTo(cx+R*1.10,cy+R*1.05);ctx.lineTo(cx+R*0.82,cy+R*1.05);ctx.lineTo(cx+R*0.86,cy-R*0.30);ctx.quadraticCurveTo(cx,cy-R*0.78,cx-R*0.86,cy-R*0.30);ctx.lineTo(cx-R*0.82,cy+R*1.05);ctx.lineTo(cx-R*1.10,cy+R*1.05);ctx.closePath();ctx.fill();}
+  else if(S.hair==="cacheado"){for(var i=0;i<11;i++){var a=Math.PI*(1.02+i*0.096);ctx.beginPath();ctx.arc(cx+Math.cos(a)*R*0.92,cy+Math.sin(a)*R*0.92,R*0.30,0,7);ctx.fill();}}
+  else if(S.hair==="careca"){ctx.fillStyle="rgba(255,255,255,.35)";ctx.beginPath();ctx.ellipse(cx-R*0.38,cy-R*0.62,R*0.26,R*0.13,-0.6,0,7);ctx.fill();}
+  /* accessory */
+  if(S.acc==="sol"){ctx.fillStyle="#111827";
+    ctx.beginPath();ctx.roundRect(cx-ex-R*0.30,ey-R*0.20,R*0.58,R*0.42,R*0.14);ctx.roundRect(cx+ex-R*0.28,ey-R*0.20,R*0.58,R*0.42,R*0.14);ctx.fill();
+    ctx.fillRect(cx-R*0.10,ey-R*0.12,R*0.20,R*0.08);
+    ctx.fillStyle="rgba(255,255,255,.35)";ctx.save();ctx.translate(cx-ex,ey);ctx.rotate(-0.5);ctx.fillRect(-R*0.06,-R*0.24,R*0.10,R*0.48);ctx.restore();}
+  else if(S.acc==="grau"){ctx.strokeStyle="#374151";ctx.lineWidth=R*0.05;
+    ctx.beginPath();ctx.arc(cx-ex,ey,R*0.27,0,7);ctx.stroke();ctx.beginPath();ctx.arc(cx+ex,ey,R*0.27,0,7);ctx.stroke();
+    ctx.beginPath();ctx.moveTo(cx-ex+R*0.27,ey-R*0.05);ctx.quadraticCurveTo(cx,ey-R*0.16,cx+ex-R*0.27,ey-R*0.05);ctx.stroke();}
+  else if(S.acc==="bone"){ctx.fillStyle="#dc2626";ctx.beginPath();ctx.arc(cx,cy-R*0.28,R*0.98,Math.PI,0);ctx.closePath();ctx.fill();
+    ctx.beginPath();ctx.ellipse(cx,cy-R*0.28,R*1.22,R*0.20,0,0,Math.PI);ctx.fill();
+    ctx.fillStyle="#991b1b";ctx.beginPath();ctx.arc(cx,cy-R*1.24,R*0.09,0,7);ctx.fill();}
+  else if(S.acc==="laco"){ctx.fillStyle="#ec4899";var lx=cx+R*0.62,ly=cy-R*0.88;
+    ctx.beginPath();ctx.moveTo(lx,ly);ctx.lineTo(lx-R*0.42,ly-R*0.26);ctx.lineTo(lx-R*0.42,ly+R*0.26);ctx.closePath();ctx.fill();
+    ctx.beginPath();ctx.moveTo(lx,ly);ctx.lineTo(lx+R*0.42,ly-R*0.26);ctx.lineTo(lx+R*0.42,ly+R*0.26);ctx.closePath();ctx.fill();
+    ctx.beginPath();ctx.arc(lx,ly,R*0.13,0,7);ctx.fill();}
+  else if(S.acc==="coroa"){ctx.fillStyle="#fbbf24";ctx.strokeStyle="#b45309";ctx.lineWidth=R*0.035;
+    var cw2=R*0.95,ch2=R*0.52,top=cy-R*1.38;
+    ctx.beginPath();ctx.moveTo(cx-cw2/2,top+ch2);ctx.lineTo(cx-cw2/2,top);ctx.lineTo(cx-cw2/6,top+ch2*0.45);ctx.lineTo(cx,top-ch2*0.18);ctx.lineTo(cx+cw2/6,top+ch2*0.45);ctx.lineTo(cx+cw2/2,top);ctx.lineTo(cx+cw2/2,top+ch2);ctx.closePath();ctx.fill();ctx.stroke();
+    ctx.fillStyle="#e11d48";ctx.beginPath();ctx.arc(cx,top+ch2*0.68,R*0.08,0,7);ctx.fill();}
+}
+function swatchRow(colors,value,onPick){
+  var row=el("div","opt-row");
+  colors.forEach(function(c){
+    var b=el("button","swatch");b.type="button";b.style.background=c;b.setAttribute("aria-pressed",c===value?"true":"false");b.setAttribute("aria-label",c);
+    b.addEventListener("click",function(){row.querySelectorAll(".swatch").forEach(function(x){x.setAttribute("aria-pressed","false");});b.setAttribute("aria-pressed","true");onPick(c);});
+    row.appendChild(b);
+  });
+  return row;
+}
+var AV_LABELS={
+pt:{eyes:{normal:"Normais",feliz:"Felizes",piscando:"Piscando",coracao:"Coração",estrela:"Estrela"},mouth:{sorriso:"Sorriso",gargalhada:"Gargalhada",lingua:"Língua",surpreso:"Surpreso",serio:"Sério"},hair:{curto:"Curto",moicano:"Moicano",longo:"Longo",cacheado:"Cacheado",careca:"Careca"},acc:{none:"Nenhum",sol:"Óculos de sol",grau:"Óculos de grau",bone:"Boné",laco:"Laço",coroa:"Coroa"}},
+en:{eyes:{normal:"Normal",feliz:"Happy",piscando:"Winking",coracao:"Hearts",estrela:"Stars"},mouth:{sorriso:"Smile",gargalhada:"Laugh",lingua:"Tongue",surpreso:"Surprised",serio:"Serious"},hair:{curto:"Short",moicano:"Mohawk",longo:"Long",cacheado:"Curly",careca:"Bald"},acc:{none:"None",sol:"Sunglasses",grau:"Glasses",bone:"Cap",laco:"Bow",coroa:"Crown"}},
+es:{eyes:{normal:"Normales",feliz:"Felices",piscando:"Guiñando",coracao:"Corazón",estrela:"Estrella"},mouth:{sorriso:"Sonrisa",gargalhada:"Carcajada",lingua:"Lengua",surpreso:"Sorprendido",serio:"Serio"},hair:{curto:"Corto",moicano:"Cresta",longo:"Largo",cacheado:"Rizado",careca:"Calvo"},acc:{none:"Ninguno",sol:"Gafas de sol",grau:"Gafas",bone:"Gorra",laco:"Moño",coroa:"Corona"}}};
+function toolAvatar(body){
+  var S={skin:SKINS[1],eyes:"normal",mouth:"sorriso",hair:"curto",hairColor:"#3b2a20",acc:"none",bg:AV_BG[0],shirt:"#7c3aed"};
+  var ed=editorScaffold(600,600,true),ctx=ed.ctx,msg=msgBox();
+  ed.cv.style.cursor="default";
+  function draw(){drawAvatar(ctx,600,600,S);}
+  var panel=el("div","panel");
+  function rebuild(){panel.innerHTML="";buildPanel();}
+  function buildPanel(){
+    panel.appendChild(field(t("skin"),swatchRow(SKINS,S.skin,function(c){S.skin=c;draw();})));
+    ["eyes","mouth","hair","acc"].forEach(function(part){
+      var labels=AV_LABELS[lang][part];
+      var labelKey={eyes:"eyes",mouth:"mouth",hair:"hair",acc:"accessory"}[part];
+      panel.appendChild(field(t(labelKey),optRow(Object.keys(labels).map(function(k){return{value:k,label:labels[k]};}),S[part],function(v){S[part]=v;draw();})));
+    });
+    var hairCol=colorInput(S.hairColor);
+    hairCol.addEventListener("input",function(){S.hairColor=hairCol.value;draw();});
+    var shirtCol=colorInput(S.shirt);
+    shirtCol.addEventListener("input",function(){S.shirt=shirtCol.value;draw();});
+    var crow=el("div","row");crow.appendChild(hairCol);crow.appendChild(shirtCol);
+    panel.appendChild(field(t("color"),crow));
+    panel.appendChild(field(t("bg"),swatchRow(AV_BG,S.bg,function(c){S.bg=c;draw();})));
+    var bRand=el("button","btn block",esc(t("random")));bRand.type="button";
+    bRand.addEventListener("click",function(){
+      function pick(a){return a[Math.floor(Math.random()*a.length)];}
+      S.skin=pick(SKINS);S.eyes=pick(Object.keys(AV_LABELS.pt.eyes));S.mouth=pick(Object.keys(AV_LABELS.pt.mouth));
+      S.hair=pick(Object.keys(AV_LABELS.pt.hair));S.acc=pick(Object.keys(AV_LABELS.pt.acc));S.bg=pick(AV_BG);
+      S.hairColor=pick(["#111111","#3b2a20","#92400e","#f59e0b","#dc2626","#7c3aed","#0ea5e9","#ec4899"]);
+      S.shirt=pick(["#7c3aed","#dc2626","#0ea5e9","#16a34a","#f59e0b","#ec4899"]);
+      rebuild();draw();
+    });
+    panel.appendChild(bRand);
+    var dlRow=el("div","row");dlRow.style.marginTop="10px";
+    var bPng=el("button","btn primary grow",esc(t("downloadPng")));bPng.type="button";
+    var bStk=el("button","btn sun grow",esc(t("dlStickerAvatar")));bStk.type="button";
+    bPng.addEventListener("click",async function(){downloadBlob(await canvasBlob(ed.cv,"image/png"),"bambumeme-avatar.png");setMsg(msg,t("exported"),true);});
+    bStk.addEventListener("click",async function(){
+      var out=el("canvas");out.width=512;out.height=512;
+      var keepBg=S.bg;S.bg=null;drawAvatar(out.getContext("2d"),512,512,S);S.bg=keepBg;
+      var b=await stickerBlob(out);
+      downloadBlob(b,"bambumeme-avatar.webp");
+      setMsg(msg,t("stickerOk")(Math.max(1,Math.round(b.size/1024))),true);
+    });
+    dlRow.appendChild(bPng);dlRow.appendChild(bStk);
+    panel.appendChild(dlRow);panel.appendChild(msg);
+  }
+  buildPanel();
+  ed.side.appendChild(panel);
+  body.appendChild(ed.root);draw();
+}
+
+/* ============ home, routing, footer, language ============ */
+var TOOLS=[
+ {id:"meme",icon:'<svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="6" width="40" height="36" rx="5" fill="none" stroke="#7c3aed" stroke-width="3.5"/><path d="M4 32l11-11 8 8 7-6 14 12" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-linejoin="round"/><circle cx="15" cy="16" r="3.5" fill="#7c3aed"/></svg>',run:toolMeme},
+ {id:"sticker",icon:'<svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><path d="M8 6h24l10 10v26H8z" fill="none" stroke="#7c3aed" stroke-width="3.5" stroke-linejoin="round"/><path d="M32 6v10h10" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-linejoin="round"/><circle cx="20" cy="24" r="2.4" fill="#7c3aed"/><circle cx="29" cy="24" r="2.4" fill="#7c3aed"/><path d="M18 31q6.5 5 13 0" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round"/></svg>',run:toolSticker},
+ {id:"story",icon:'<svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><rect x="13" y="4" width="22" height="40" rx="4" fill="none" stroke="#7c3aed" stroke-width="3.5"/><rect x="17" y="30" width="14" height="4" rx="2" fill="#f59e0b"/><rect x="19" y="37" width="10" height="3" rx="1.5" fill="#7c3aed"/></svg>',run:toolStory},
+ {id:"frame",icon:'<svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="30" height="32" rx="3" fill="none" stroke="#7c3aed" stroke-width="3.5"/><path d="M27 6h13a3 3 0 013 3v11c0 6-5 9-11 9H27z" fill="#f59e0b"/></svg>',run:toolFrame},
+ {id:"avatar",icon:'<svg width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="17" fill="#fbbf24"/><circle cx="18" cy="21" r="2.2" fill="#3b0764"/><circle cx="30" cy="21" r="2.2" fill="#3b0764"/><path d="M16.5 28q7.5 7 15 0" fill="none" stroke="#3b0764" stroke-width="3" stroke-linecap="round"/></svg>',run:toolAvatar}
+];
+var currentTool=null;
+function renderGrid(filter){
+  var grid=$("#toolGrid");grid.innerHTML="";
+  TOOLS.forEach(function(tool){
+    var meta=t("tools")[tool.id];
+    if(filter&&(meta[0]+" "+meta[1]).toLowerCase().indexOf(filter.toLowerCase())<0)return;
+    var card=el("button","card");card.type="button";
+    card.innerHTML='<span class="tile">'+tool.icon+'</span><h3>'+esc(meta[0])+'</h3><p>'+esc(meta[1])+'</p>';
+    card.addEventListener("click",function(){openTool(tool.id);});
+    grid.appendChild(card);
+  });
+}
+function openTool(id){
+  var tool=TOOLS.filter(function(x){return x.id===id;})[0];if(!tool)return;
+  currentTool=id;
+  $("#homeView").hidden=true;$("#toolView").hidden=false;
+  var meta=t("tools")[id];
+  $("#toolTitle").textContent=meta[0];$("#toolSub").textContent=meta[1];
+  var body=$("#toolBody");body.innerHTML="";
+  tool.run(body);
+  window.scrollTo({top:0});
+}
+function goHome(){currentTool=null;$("#toolView").hidden=true;$("#homeView").hidden=false;window.scrollTo({top:0});}
+
+var FAMILY=[
+ ["Portal","https://mariobignami.github.io/"],
+ ["BambuPDF","https://mariobignami.github.io/bambupdf/"],
+ ["BambuVídeo","https://mariobignami.github.io/bambu-video/"],
+ ["BambuÁudio","https://mariobignami.github.io/bambu-audio/"],
+ ["BambuFoto","https://mariobignami.github.io/bambu-foto/"],
+ ["BambuQR","https://mariobignami.github.io/bambu-qr/"],
+ ["BambuCurrículo","https://mariobignami.github.io/bambu-curriculo/"],
+ ["BambuCalc","https://mariobignami.github.io/bambu-calc/"],
+ ["BambuDev","https://mariobignami.github.io/bambu-dev/"],
+ ["BambuNegócio","https://mariobignami.github.io/bambu-negocio/"],
+ ["BambuTexto","https://mariobignami.github.io/bambu-texto/"],
+ ["BambuMoeda","https://mariobignami.github.io/bambu-moeda/"],
+ ["BambuFesta","https://mariobignami.github.io/bambu-festa/"],
+ ["BambuSaúde","https://mariobignami.github.io/bambu-saude/"],
+ ["BambuMeme","https://mariobignami.github.io/bambu-meme/"],
+ ["FipeFácil","https://mariobignami.github.io/fipefacil/"]
+];
+function renderFooter(){
+  var nav=$("#footLinks");nav.innerHTML="";
+  FAMILY.forEach(function(item){
+    var a=el("a",null,esc(item[0]));a.href=item[1];a.target="_blank";a.rel="noopener";
+    if(item[0]==="BambuMeme")a.setAttribute("aria-current","page");
+    nav.appendChild(a);
+  });
+}
+function renderFaq(){
+  $("#aboutTitle").textContent=t("aboutTitle");
+  $("#aboutText").textContent=t("about");
+  $("#faqTitle").textContent=t("faqTitle");
+  var list=$("#faqList");list.innerHTML="";
+  t("faq").forEach(function(pair){
+    var d=el("details","faq-item");
+    d.innerHTML="<summary>"+esc(pair[0])+"</summary><p>"+esc(pair[1])+"</p>";
+    list.appendChild(d);
+  });
+}
+function applyLang(){
+  document.documentElement.lang=lang==="pt"?"pt-BR":lang;
+  document.querySelectorAll("[data-i18n]").forEach(function(n){n.textContent=t(n.getAttribute("data-i18n"));});
+  $("#heroTitle").innerHTML=t("heroTitle");
+  $("#search").placeholder=t("searchPh");
+  document.querySelectorAll(".lang-switch button").forEach(function(b){b.setAttribute("aria-pressed",b.getAttribute("data-lang")===lang?"true":"false");});
+  renderGrid($("#search").value.trim());
+  renderFaq();
+  if(currentTool)openTool(currentTool);
+}
+document.querySelectorAll(".lang-switch button").forEach(function(b){
+  b.addEventListener("click",function(){
+    lang=b.getAttribute("data-lang");
+    try{localStorage.setItem("bambumeme-lang",lang);}catch(e){}
+    applyLang();
+  });
+});
+$("#search").addEventListener("input",function(){renderGrid(this.value.trim());});
+$("#backBtn").addEventListener("click",goHome);
+$("#brandBtn").addEventListener("click",goHome);
+
+/* ad: show only if it actually fills */
+(function(){
+  var slot=$("#adSlot");
+  try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}
+  setTimeout(function(){
+    var ins=slot.querySelector("ins");
+    if(ins&&ins.getAttribute("data-ad-status")==="filled"){slot.hidden=false;}
+    else{slot.hidden=true;slot.remove();}
+  },3500);
+})();
+
+lang=detectLang();
+renderFooter();
+applyLang();
+</script>
+</body>
+</html>
